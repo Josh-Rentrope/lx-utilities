@@ -1,0 +1,54 @@
+# depslib dependency file v1.0
+1496608573 source:/home/josh/GitRepos/Something/Utilities/main.cpp
+	<opencv2/core/core.hpp>
+	<opencv2/imgproc/imgproc.hpp>
+	<opencv2/highgui/highgui.hpp>
+	<iostream>
+	<string>
+	<vector>
+	<thread>
+	<boost/array.hpp>
+	<boost/asio.hpp>
+	<boost/bind.hpp>
+	<boost/shared_ptr.hpp>
+	<boost/thread.hpp>
+	"UDPDefs.h"
+	"CPPPiece.h"
+
+1496614072 /home/josh/GitRepos/Something/Utilities/include/UDPDefs.h
+	<opencv2/core/core.hpp>
+	<opencv2/imgproc/imgproc.hpp>
+	<opencv2/highgui/highgui.hpp>
+	<iostream>
+	<string>
+	<vector>
+	<thread>
+	<boost/array.hpp>
+	<boost/asio.hpp>
+	<boost/bind.hpp>
+	<boost/shared_ptr.hpp>
+	<boost/thread.hpp>
+
+1496612650 source:/home/josh/GitRepos/Something/Utilities/src/CPPPiece.cpp
+	"CPPPiece.h"
+	"UDPDefs.h"
+	<opencv2/core/core.hpp>
+	<opencv2/imgproc/imgproc.hpp>
+	<opencv2/highgui/highgui.hpp>
+	<iostream>
+	<string>
+	<vector>
+	<thread>
+	<boost/array.hpp>
+	<boost/asio.hpp>
+	<boost/bind.hpp>
+	<boost/shared_ptr.hpp>
+	<boost/thread.hpp>
+
+1496608916 /home/josh/GitRepos/Something/Utilities/include/CPPPiece.h
+	"UDPDefs.h"
+	<opencv2/core/core.hpp>
+
+1496607397 source:/home/josh/GitRepos/Something/Utilities/src/UDPDefs.cpp
+	"UDPDefs.h"
+

@@ -88,7 +88,7 @@ int notMain()
     cv::Mat frame;
 
     //data/smallFace.png
-    Mat img = imread("./data/Wayward_Cover.PNG", CV_LOAD_IMAGE_COLOR);
+    /*Mat img = imread("./data/Wayward_Cover.PNG", CV_LOAD_IMAGE_COLOR);
     if(img.empty()){
 
         img = imread("../../data/Wayward_Cover.PNG", CV_LOAD_IMAGE_COLOR);
@@ -96,7 +96,7 @@ int notMain()
         if(img.empty()){
             return -1;
         }
-    }
+    }*/
     ;
     boost::asio::io_service io_service;
 
@@ -112,7 +112,6 @@ int notMain()
     std::vector<uchar> vectordata(matAsString.begin(),matAsString.end());
     cv::Mat data_mat(26, 26, 16, vectordata.data());
     cv::imshow("Reconstruction Veri", data_mat);/**/
-    imshow("Preview", img);
     //waitKey(0);
 
     //client.send("Done");
@@ -131,10 +130,10 @@ int notMain()
     ///IO Service needs to be thread so that original handle can update the cv Window
     boost::thread bt(boost::bind(&boost::asio::io_service::run, &io_service));
     //io_service.run();/**/
-    //std::cout << "IO service" << std::endl;
+    
     CPPPiece cpp(&client,&server);
-    cpp.sendImage(img);
-
+    //cpp.sendImage(img);
+	std::cout << "Looking for images" << std::endl;
     //display.display();
 
     waitKey(0);
